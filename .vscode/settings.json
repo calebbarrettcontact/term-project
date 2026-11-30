@@ -1,0 +1,18 @@
+{
+    "workbench.editorAssociations": {
+        "*.copilotmd": "vscode.markdown.preview.editor",
+        "*.parquet": "duckdb.dataFileViewer",
+        "*.csv": "duckdb.dataFileViewer",
+        "*.tsv": "duckdb.dataFileViewer",
+        "*.xlsx": "duckdb.dataFileViewer"
+    },
+    "duckdb.databases": [
+        {
+            "alias": "term-project",
+            "type": "file",
+            "path": "c:\\Users\\barre\\Documents\\Visual Studio Code\\term-project\\term-project.duckdb",
+            "attached": true
+        }
+    ],
+    "duckdb.defaultDatabase": "term-project"
+}
